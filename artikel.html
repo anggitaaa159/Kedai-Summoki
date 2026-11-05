@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dimsum Summoki: Camilan Lezat dengan Pilihan Topping Favorit</title>
+
+    <meta name="description" content="Kenali Dimsum Summoki dengan pilihan topping mentai, bolognese, barbeque, dan mix. Temukan menu serta harga Dimsum Summoki di sini.">
+
+    <meta name="keywords" content="Dimsum Summoki, dimsum enak, dimsum mentai, dimsum bolognese, dimsum barbeque">
+
+    <meta name="author" content="Kedai Summoki">
+
+    <link rel="canonical" href="https://anggitaaa159.github.io/Kedai-Summoki/artikel.html">
+
+    <meta property="og:title" content="Dimsum Summoki: Camilan Lezat dengan Pilihan Topping Favorit">
+    <meta property="og:description" content="Kenali pilihan menu Dimsum Summoki dan temukan camilan favoritmu.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://anggitaaa159.github.io/Kedai-Summoki/artikel.html">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf4;
+            color: #44352e;
+            line-height: 1.8;
+        }
+
+        /* NAVBAR */
+        header {
+            background-color: #fff;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #a94f2b;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #44352e;
+            margin-left: 25px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #c46b3c;
+        }
+
+        /* HERO */
+        .hero {
+            background: #f7e5d5;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero span {
+            color: #a94f2b;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            max-width: 850px;
+            margin: 15px auto;
+            font-size: 38px;
+            line-height: 1.3;
+            color: #633c2d;
+        }
+
+        .hero p {
+            color: #765e50;
+            font-size: 16px;
+        }
+
+        /* CONTENT */
+        .container {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .article-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 18px;
+            margin-bottom: 25px;
+        }
+
+        .article-info {
+            color: #997d6c;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        article h2 {
+            color: #8e482c;
+            font-size: 25px;
+            margin-top: 35px;
+            margin-bottom: 12px;
+        }
+
+        article h3 {
+            color: #a65a38;
+            font-size: 19px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        article p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .menu-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .menu-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid #f0dfd2;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+
+        .menu-card h3 {
+            margin-top: 0;
+        }
+
+        .price {
+            color: #a94f2b;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        .cta {
+            background: #f7e5d5;
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .cta h2 {
+            margin-top: 0;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: #a94f2b;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .cta a:hover {
+            background: #843c23;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 25px;
+            color: #a94f2b;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #633c2d;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .article-image {
+                height: 230px;
+            }
+
+            .menu-list {
+                grid-template-columns: 1fr;
+            }
+
+            article h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">Summoki.</div>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="index.html#menu">Menu</a>
+            <a href="index.html#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <span>Artikel Kedai Summoki</span>
+
+        <h1>Dimsum Summoki: Camilan Lezat dengan Pilihan Topping Favorit</h1>
+
+        <p>Kenali berbagai pilihan menu dimsum untuk menemani waktu santaimu.</p>
+    </section>
+
+    <!-- ARTIKEL -->
+    <main class="container">
+
+        <article>
+
+            <img
+                src="assets/dimsum-summoki.jpg"
+                alt="Dimsum Summoki dengan pilihan topping favorit"
+                class="article-image"
+            >
+
+            <div class="article-info">
+                Kedai Summoki | Artikel Kuliner
+            </div>
+
+            <p>
+                Saat mencari camilan yang praktis dan cocok dinikmati kapan saja,
+                dimsum bisa menjadi salah satu pilihan yang menarik. Makanan ini
+                dapat dinikmati saat bersantai, berkumpul bersama teman, maupun
+                menghabiskan waktu bersama keluarga. Salah satu tempat yang
+                menawarkan pilihan camilan dimsum adalah
+                <strong>Kedai Summoki</strong>.
+            </p>
+
+            <p>
+                Dimsum Summoki hadir dengan beberapa pilihan topping yang
+                memberikan variasi rasa. Dengan pilihan menu yang beragam,
+                pelanggan dapat menyesuaikan camilan sesuai selera masing-masing.
+            </p>
+
+            <h2>Mengenal Kedai Summoki</h2>
+
+            <p>
+                Kedai Summoki merupakan usaha kuliner yang menawarkan berbagai
+                pilihan dimsum dengan topping yang berbeda. Usaha ini hadir
+                untuk memberikan pilihan camilan yang lezat dan praktis untuk
+                dinikmati dalam berbagai suasana.
+            </p>
+
+            <p>
+                Salah satu hal yang ditawarkan oleh Summoki adalah variasi
+                topping, sehingga pelanggan memiliki beberapa pilihan rasa.
+                Selain itu, pemesanan dapat dilakukan dengan mudah melalui
+                kontak WhatsApp yang tersedia pada website Kedai Summoki.
+            </p>
+
+            <h2>Pilihan Menu Dimsum Summoki</h2>
+
+            <p>
+                Salah satu daya tarik Dimsum Summoki adalah pilihan menu
+                dengan variasi topping. Berikut beberapa menu yang tersedia:
+            </p>
+
+            <h3>1. Dimsum Mentai</h3>
+
+            <p>
+                Dimsum Mentai merupakan pilihan bagi pelanggan yang menyukai
+                perpaduan dimsum dengan saus mentai. Menu ini cocok bagi
+                pelanggan yang ingin mencoba variasi rasa berbeda.
+            </p>
+
+            <h3>2. Dimsum Bolognese</h3>
+
+            <p>
+                Dimsum Bolognese menawarkan perpaduan dimsum dengan saus
+                bolognese. Menu ini menjadi alternatif bagi pelanggan yang
+                ingin menikmati dimsum dengan pilihan topping yang berbeda.
+            </p>
+
+            <h3>3. Dimsum Barbeque</h3>
+
+            <p>
+                Bagi pelanggan yang menyukai saus barbeque, menu ini dapat
+                menjadi pilihan. Dimsum Barbeque memberikan variasi rasa
+                yang dapat dinikmati sebagai camilan.
+            </p>
+
+            <h3>4. Dimsum Mix</h3>
+
+            <p>
+                Dimsum Mix menjadi pilihan bagi pelanggan yang ingin
+                menikmati kombinasi menu dalam satu pilihan. Menu ini
+                cocok untuk yang ingin mencoba variasi dimsum Summoki.
+            </p>
+
+            <h2>Daftar Harga Dimsum Summoki</h2>
+
+            <p>
+                Berikut daftar harga menu yang tercantum pada website
+                Kedai Summoki:
+            </p>
+
+            <div class="menu-list">
+
+                <div class="menu-card">
+                    <h3>Dimsum Mentai</h3>
+                    <p>Dimsum dengan topping saus mentai.</p>
+                    <div class="price">Rp30.000</div>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Dimsum Bolognese</h3>
+                    <p>Dimsum dengan saus bolognese.</p>
+                    <div class="price">Rp30.000</div>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Dimsum Barbeque</h3>
+                    <p>Dimsum dengan saus barbeque.</p>
+                    <div class="price">Rp15.000</div>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Dimsum Mix</h3>
+                    <p>Pilihan campuran beberapa rasa.</p>
+                    <div class="price">Rp30.000</div>
+                </div>
+
+            </div>
+
+            <h2>Dimsum Cocok untuk Berbagai Suasana</h2>
+
+            <p>
+                Dimsum dapat menjadi pilihan camilan untuk menemani berbagai
+                aktivitas. Misalnya, saat bersantai di rumah, berkumpul
+                bersama teman, atau menikmati waktu bersama keluarga.
+                Dengan adanya beberapa pilihan topping, pelanggan dapat
+                memilih menu sesuai selera.
+            </p>
+
+            <p>
+                Variasi menu yang tersedia di Kedai Summoki juga memberikan
+                alternatif bagi pelanggan yang ingin mencoba rasa berbeda.
+                Pelanggan dapat melihat pilihan menu terlebih dahulu melalui
+                website sebelum melakukan pemesanan.
+            </p>
+
+            <h2>Cara Memesan Dimsum Summoki</h2>
+
+            <p>
+                Bagi yang tertarik mencoba menu dari Kedai Summoki,
+                pemesanan dapat dilakukan melalui kontak WhatsApp yang
+                tersedia pada website. Pelanggan dapat menanyakan pilihan
+                menu, harga, promo, serta ketersediaan produk sebelum
+                melakukan pemesanan.
+            </p>
+
+            <p>
+                Untuk melihat informasi menu dan mengenal lebih lanjut
+                produk yang ditawarkan, kunjungi
+                <a href="index.html">website resmi Kedai Summoki</a>.
+            </p>
+
+            <h2>Kesimpulan</h2>
+
+            <p>
+                Dimsum Summoki merupakan salah satu pilihan camilan dengan
+                variasi topping yang dapat disesuaikan dengan selera
+                pelanggan. Mulai dari Dimsum Mentai, Bolognese, Barbeque,
+                hingga Dimsum Mix, setiap menu menawarkan pilihan yang
+                berbeda.
+            </p>
+
+            <p>
+                Jika ingin mencoba camilan dimsum dengan beberapa pilihan
+                topping, Kedai Summoki dapat menjadi salah satu pilihan
+                yang bisa dipertimbangkan. Kunjungi website Kedai Summoki
+                untuk melihat daftar menu dan mendapatkan informasi
+                pemesanan lebih lanjut.
+            </p>
+
+            <!-- CTA -->
+            <div class="cta">
+                <h2>Yuk, Coba Dimsum Summoki!</h2>
+
+                <p>
+                    Temukan menu favoritmu dan hubungi Kedai Summoki
+                    untuk informasi pemesanan.
+                </p>
+
+                <a href="index.html">Kunjungi Website Summoki</a>
+            </div>
+
+            <a href="index.html" class="back-link">
+                ← Kembali ke Halaman Utama
+            </a>
+
+        </article>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Kedai Summoki. Dimsum favoritmu.</p>
+    </footer>
+
+</body>
+</html>
